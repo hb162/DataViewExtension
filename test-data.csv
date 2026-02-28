@@ -1,0 +1,16 @@
+ID,Họ Tên,Email,Phòng Ban,Chức Vụ,Lương,Ngày Vào,Trạng Thái,Số Điện Thoại,Địa Chỉ
+1,Nguyễn Văn An,an.nguyen@company.com,Engineering,Senior Developer,25000000,2020-03-15,Active,0901234567,Quận 1 TP.HCM
+2,Trần Thị Bình,binh.tran@company.com,Marketing,Marketing Manager,22000000,2019-07-01,Active,0912345678,Quận 3 TP.HCM
+3,Lê Hoàng Cường,cuong.le@company.com,Engineering,Tech Lead,30000000,2018-11-20,Active,0923456789,Quận 7 TP.HCM
+4,Phạm Minh Dũng,dung.pham@company.com,HR,HR Specialist,18000000,2021-01-10,Active,0934567890,Quận Bình Thạnh TP.HCM
+5,Hoàng Thị Em,em.hoang@company.com,Finance,Accountant,20000000,2020-06-25,Inactive,0945678901,Quận 2 TP.HCM
+6,Võ Đức Phong,phong.vo@company.com,Engineering,Junior Developer,15000000,2023-02-14,Active,0956789012,Quận Tân Bình TP.HCM
+7,Đặng Thị Giang,giang.dang@company.com,Marketing,Content Writer,16000000,2022-08-30,Active,0967890123,Quận Gò Vấp TP.HCM
+8,Bùi Quốc Hải,hai.bui@company.com,Engineering,DevOps Engineer,27000000,2019-04-18,Active,0978901234,Quận 9 TP.HCM
+9,Ngô Thị Inh,inh.ngo@company.com,Finance,Finance Manager,28000000,2017-12-01,Active,0989012345,Quận Phú Nhuận TP.HCM
+10,Trịnh Văn Khoa,khoa.trinh@company.com,Engineering,QA Engineer,21000000,2021-09-05,Inactive,0990123456,Quận Thủ Đức TP.HCM
+11,Lý Thị Lan,lan.ly@company.com,HR,HR Manager,26000000,2018-05-22,Active,0901234568,Quận 10 TP.HCM
+12,Mai Đức Minh,minh.mai@company.com,Engineering,Backend Developer,23000000,2020-11-11,Active,0912345679,Quận 4 TP.HCM
+13,Phan Thị Ngọc,ngoc.phan@company.com,Marketing,SEO Specialist,17000000,2022-03-28,Active,0923456790,Quận 5 TP.HCM
+14,Dương Văn Ơn,on.duong@company.com,Finance,Auditor,19000000,2021-07-15,Active,0934567891,Quận 6 TP.HCM
+15,Hồ Thị Phượng,phuong.ho@company.com,Engineering,Frontend Developer,24000000,2019-10-08,Inactive,0945678902,"Quận 8, TP.HCM"
